@@ -18,6 +18,6 @@ Follow these steps to create a new enemy. All code adjustments are done in the *
     ```
     To see all possible options for a configuration, refer to the `CharacterCfg` class of the `Character.kt` file
 4. Finally, to link your new character to the correct graphics go to the **graphics_raw/gameObjects** folder of the **root** project. Create a new folder using the same name as the enum value of the `ModelType` value that you have added.
-5. Add your graphics to this folder, start the **graphicsTexPackProject.tpproj** texture packer project located in the **graphics_raw** folder and repack the **gameObjects** atlas. <br>
+5. Add your graphics to this folder, start the **graphicsTexPackProject.tpproj** [texture packer](https://github.com/crashinvaders/gdx-texture-packer-gui/releases) project located in the **graphics_raw** folder and repack the **gameObjects** atlas. <br>
 The convention for the file names is the following: "`AnimationType`_INDEX" (refer to `AnimationComponent.kt` file). <br>
 For example if you have a run animation with three frames then the names of the files would be: RUN_0, RUN_1, RUN_2
