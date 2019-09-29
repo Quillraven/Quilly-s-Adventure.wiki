@@ -1,6 +1,6 @@
 **Table of contents**
-* Home
-  * How to create a new Enemy
+* [Home](https://github.com/Quillraven/QuillyJumper/wiki/Home)
+  * [How to create a new Enemy](https://github.com/Quillraven/QuillyJumper/wiki/How-to-create-a-new-Enemy)
   * How to create a new Item
   * How to setup a map in Tiled
     * Layer name conventions
