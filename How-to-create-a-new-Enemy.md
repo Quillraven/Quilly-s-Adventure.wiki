@@ -21,3 +21,18 @@ Follow these steps to create a new enemy. All code adjustments are done in the *
 5. Add your graphics to this folder, start the **graphicsTexPackProject.tpproj** [texture packer](https://github.com/crashinvaders/gdx-texture-packer-gui/releases) project located in the **graphics_raw** folder and repack the **gameObjects** atlas. <br>
 The convention for the file names is the following: "`AnimationType`_INDEX" (refer to `AnimationComponent.kt` file). <br>
 For example if you have a run animation with three frames then the names of the files would be: RUN_0, RUN_1, RUN_2
+6. Sometimes the graphic does not exactly match the physic boundaries. In that case you can use the `collisionBodyOffset` of a `CharacterCfg`. <br>
+Example: To correct the physic body by moving it 3 pixels to the right we can adjust the configuration from above to this:
+    ```diff
+    cfg(Character.BAT, EntityType.ENEMY, ModelType.BAT) {
+        speed = 0.3f
+        size(0.5f, 0.5f)
+        attackRange = 0.15f
+        attackCooldown = 2f
+        damage = 2f
+        life = 10f
+        defaultState = DefaultEnemyState.IDLE
+        aggroRange = 2.5f
+    +   collisionBodyOffset(3f * UNIT_SCALE, 0f)
+    }
+    ```
