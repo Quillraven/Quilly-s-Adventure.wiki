@@ -3,7 +3,7 @@ An enemy is treated as a **character** from a code point of view. It is not diff
 Follow these steps to create a new enemy. All code adjustments are done in the **core** project:
 1. Add a new enum value to the `Character` enum in the `Character.kt` file
 2. Add a new enum value to the `ModelType` enum in the `AnimationComponent.kt` file
-3. Add a new configuration for the enum value that you have created in step 1 within the `initCharacterConfigurations` method of the `GameScreen.kt` file. Let's say that you have added the value **BAT** to both enums then a new configuration might look like this:
+3. Add a new configuration for the enum value that you have created in step 1 within the `loadCharacterConfigurations` method of the `Character.kt` file. Let's say that you have added the value **BAT** to both enums then a new configuration might look like this:
     ```kotlin
     cfg(Character.BAT, EntityType.ENEMY, ModelType.BAT) {
         speed = 0.3f
@@ -36,3 +36,4 @@ Example: To correct the physic body by moving it 3 pixels to the right we can ad
     +   collisionBodyOffset(3f * UNIT_SCALE, 0f)
     }
     ```
+7. Sometimes you want to play a sound effect when a certain animation is played. You can configure that in the `getSound` function of the `AnimationSystem`.
