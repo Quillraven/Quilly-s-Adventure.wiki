@@ -1,5 +1,7 @@
 ![image](https://user-images.githubusercontent.com/93260/77851604-5751a880-71da-11ea-8541-13d11846bb92.png)
 
+![image](https://user-images.githubusercontent.com/93260/77851706-d0e99680-71da-11ea-8356-bc8ad8a4ca0c.png)
+
 There are certain conventions to consider when creating new layers in the map. For examples refer to the **assets/map** folder located at the root of the project:
 * **Tile Layers** that start with **bgd** are treated as background layers. They are rendered in the back of entities like characters or items. All other **Tile Layers** are treated as foreground layers and are rendered in front of entities.
 * The framework supports an **Object Layer** called **collision**. In this layer you can draw any type of shape. Those shapes end up as box2d static bodies in the game and are used for collision objects.
@@ -13,3 +15,4 @@ There are certain conventions to consider when creating new layers in the map. F
 * The **playerSpawnLocation** Object Layer where you can place a single **Point** object. This is the location where the player will spawn.
 * **npc** Object Layer works the same as enemy or item layer
 * **savePoint** Object Layer is used to place point objects that represent a checkpoint in the game where the player can save his progress
+* **trigger** Object Layer is used to place triggers in the map that either react on player collision or immediatly when the map is entered. The **Name** must be equal to the filename and function name of the Kotlin file in the project. These files must be placed within the **com.github.quillraven.quillysadventure.trigger** package. The **TriggerReactOnCollision* custom property defines if the trigger reacts on player collision or not.
